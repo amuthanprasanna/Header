@@ -1,0 +1,63 @@
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #d6eaf8; 
+}
+
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 20px;
+    background-color: #154360; 
+    border-radius: 12px; 
+    margin: 10px; 
+}
+
+
+
+.logo img {
+    height: 60px; 
+    transition: transform 0.3s ease;
+}
+
+.logo img:hover {
+    transform: scale(1.2); 
+}
+
+
+.logo h2 {
+    margin: 0;
+    color: #d6fb03e2;
+    transition: transform 0.3s ease;
+
+
+.nav a {
+    margin: 0 12px;
+    text-decoration: none;
+    color: #68f9a4;
+    font-weight: bold;
+}
+
+
+.search input[type="text"] {
+    padding: 5px;
+    width: 70%;
+}
+
+
+.auth button {
+    margin-left: 10px;
+    padding: 6px 12px;
+    background-color: #28a745; 
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.auth button:hover {
+    opacity: 0.9; 
+}

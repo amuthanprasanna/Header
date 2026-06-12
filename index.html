@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Header Example</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 10px 20px;
+            background-color: #154360;
+        }
+        .logo {
+            flex: 1;
+        }
+        .nav {
+            flex: 2;
+            text-align: center;
+        }
+        .nav a {
+            margin: 0 15px;
+            text-decoration: none;
+            color: #68f9a4;
+            font-weight: bold;
+        }
+        .search {
+            flex: 1;
+            text-align: center;
+        }
+        .search input[type="text"] {
+            padding: 5px;
+            width: 70%;
+        }
+        .auth {
+            flex: 1;
+            text-align: right;
+        }
+        .auth button {
+            margin-left: 10px;
+            padding: 6px 12px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        
+        <div class="logo">
+            <img src="APT logo.png" 
+                 alt="AP Traders Logo" 
+                 style="height:60px;">
+        </div>
+
+        
+        <div class="nav">
+            <a href="#">Quick Links</a>
+            <a href="#">Services</a>
+            <a href="#">Updates</a>
+            <a href="#">About Us</a>
+            <a href="#">Contact Us</a>
+        </div>
+
+        
+        <div class="search">
+            <input type="text" placeholder="Search...">
+        </div>
+
+        
+        <div class="auth">
+            <button>Login</button>
+            <button>Signup</button>
+        </div>
+    </header>
+</body>
+</html>
